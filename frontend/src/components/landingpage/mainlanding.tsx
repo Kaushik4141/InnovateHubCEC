@@ -20,7 +20,7 @@ import './styles/main.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-function App() {
+function mainlanding() {
   useEffect(() => {
     // Initialize Lenis smooth scrolling
     const lenis = new Lenis({
@@ -53,7 +53,7 @@ function App() {
   }, []);
 
   return (
-    <div className="App">
+    <div className="mainlanding">
       <Navigation />
       <Hero />
       <Showreel />
@@ -72,4 +72,4 @@ function App() {
   );
 }
 
-export default App;
+export default mainlanding;

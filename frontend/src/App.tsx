@@ -35,6 +35,7 @@ import Projects from './components/Projects'; // Import Projects from its correc
 import Competitions from './components/Competitions';
 import TeamEvent from './components/TeamEvent';
 import Landing from './components/LandingPage';
+import MainLanding from './components/landingpage/mainlanding';
 type Me = {
   _id: string;
   onboardingCompleted?: boolean;
@@ -102,6 +103,7 @@ function AppRoutes() {
     <>
       <Routes>
         <Route path="/" element={<LandingPage />} />
+        <Route path="/home" element={<MainLanding />} />
         <Route path="/team" element={<Team />} />
         <Route path="/Team" element={<Navigate to="/team" replace />} />
         <Route path="/mentors" element={<Mentors />} />
