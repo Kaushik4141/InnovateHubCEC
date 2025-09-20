@@ -34,7 +34,7 @@ import CompetitionParticipants from './components/CompetitionParticipants';
 import Projects from './components/Projects'; // Import Projects from its correct location
 import Competitions from './components/Competitions';
 import TeamEvent from './components/TeamEvent';
-import Landing from './pages/landing';
+import Landing from './components/LandingPage';
 type Me = {
   _id: string;
   onboardingCompleted?: boolean;
