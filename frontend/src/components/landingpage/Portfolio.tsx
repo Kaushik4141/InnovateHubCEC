@@ -108,11 +108,11 @@ const Portfolio: React.FC = () => {
       <div className="portfolio w-full flex flex-col items-center gap-[40px] md:gap-[70px] sticky top-[30px] left-0 overflow-hidden">
         <div className="head w-[95%] lg:w-[1240px] flex flex-col md:flex-row items-center justify-between gap-[10px] lg:gap-0">
           <h2 className="syne text-[25px] lg:text-[30px] font-semibold text-white leading-[1em] text-center md:text-start">
-            Our Handpicked Featured Portfolio
+          What We Bring to the Table 
           </h2>
           <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
             <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
-            <span>See All Projects</span>
+            <span>See All Features</span>
           </button>
         </div>
 
