@@ -1,8 +1,33 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const About: React.FC = () => {
   const navigate = useNavigate();
+  const [stats, setStats] = useState<{
+    publishedProjects: number;
+    mentors: number;
+    competitions: number;
+    activeStudents: number;
+  } | null>(null);
+  const [statsLoading, setStatsLoading] = useState(false);
+  const [statsError, setStatsError] = useState<string | null>(null);
+  const apiBase = import.meta.env.VITE_API_URL || window.location.origin;
+
+  useEffect(() => {
+    setStatsLoading(true);
+    setStatsError(null);
+    fetch(`${apiBase}/api/v1/stats/landing`)
+      .then((res) => (res.ok ? res.json() : Promise.reject(res)))
+      .then((data) => {
+        if (data && data.data) {
+          setStats(data.data);
+        } else {
+          setStatsError('Invalid response from stats API.');
+        }
+      })
+      .catch(() => setStatsError('Failed to load stats.'))
+      .finally(() => setStatsLoading(false));
+  }, [apiBase]);
 
   const goToTeam = () => {
     navigate('/');
@@ -38,33 +63,46 @@ const About: React.FC = () => {
 
           <div className="counts w-full flex items-center justify-center lg:justify-[unset] flex-wrap mt-[0px] lg:mt-[40px]">
             <div className="count-box w-[100%] md:w-[40%] flex items-center justify-center relative">
-              <h2 className="syne text-[90px] font-bold count-number">15+</h2>
+              <h2 className="syne text-[90px] font-bold count-number">
+                {statsLoading ? '...' : stats ? `${stats.activeStudents}+` : '0+'}
+              </h2>
               <p className="syne w-full text-[17px] font-bold text-white uppercase text-center absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2">
-                Years of experience
+                Active Users
               </p>
             </div>
 
             <div className="count-box w-[100%] md:w-[40%] flex items-center justify-center relative">
-              <h2 className="syne text-[90px] font-bold count-number">200+</h2>
+              <h2 className="syne text-[90px] font-bold count-number">
+                {statsLoading ? '...' : stats ? `${stats.publishedProjects}+` : '0+'}
+              </h2>
               <p className="syne w-full text-[17px] font-bold text-white uppercase text-center absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2">
-                Repeated Clients
+                Project Showcased 
               </p>
             </div>
 
             <div className="count-box w-[100%] md:w-[40%] flex items-center justify-center relative">
-              <h2 className="syne text-[90px] font-bold count-number">478</h2>
+              <h2 className="syne text-[90px] font-bold count-number">
+                {statsLoading ? '...' : stats ? `${stats.mentors}+` : '0+'}
+              </h2>
               <p className="syne w-full text-[17px] font-bold text-white uppercase text-center absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2">
-                Completed Projects
+                Mentors Available
               </p>
             </div>
 
             <div className="count-box w-[100%] md:w-[40%] flex items-center justify-center relative">
-              <h2 className="syne text-[90px] font-bold count-number">350+</h2>
+              <h2 className="syne text-[90px] font-bold count-number">
+                {statsLoading ? '...' : stats ? `${stats.competitions}+` : '0+'}
+              </h2>
               <p className="syne w-full text-[17px] font-bold text-white uppercase text-center absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2">
-                Happy Clients
+               Competitions Held
               </p>
             </div>
           </div>
+          {statsError && (
+            <div className="mt-4 text-center text-red-400 bg-red-500/10 rounded-lg p-2 border border-red-500/20">
+              {statsError}
+            </div>
+          )}
         </div>
       </div>
     </div>

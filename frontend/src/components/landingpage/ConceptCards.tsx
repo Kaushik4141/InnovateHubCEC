@@ -21,7 +21,7 @@ const ConceptCards: React.FC = () => {
       id: 1,
       title: "Project Showcase",
       description: "Project Showcase serves as the launchpad for creativity, enabling students to share their innovative work with the community. From detailed descriptions and media uploads to GitHub and live demo links, every project gets the visibility it deserves.",
-      imageUrl: "/public/project showcase.png",
+      imageUrl: "/project showcase.png",
       details: {
         left: [
           "• Upload project title, description, and skills",
@@ -41,7 +41,7 @@ const ConceptCards: React.FC = () => {
       id: 2,
       title: "Real-time Chat",
       description: "Real-time Chat transforms InnovateHubCEC into a collaborative space. Students can join public rooms (General, Projects, etc.) to brainstorm ideas or connect one-on-one with peers and mentors for private discussions. Instant, seamless, and built for teamwork.",
-      imageUrl: "/public/realtimechat.png",
+      imageUrl: "/realtimechat.png",
       details: {
         left: [
           "• Join public chatrooms (General, Projects)",
@@ -61,7 +61,7 @@ const ConceptCards: React.FC = () => {
       id: 3,
       title: "Coding Contests & Leaderboards", 
       description: "Coding Contests & Leaderboards drive learning through friendly competition. Students can participate in contests, track GitHub commits, monitor LeetCode progress, and rise on the leaderboard — motivating everyone to push their limits.",
-      imageUrl: "/public/codingcontest.png",
+      imageUrl: "/codingcontest.png",
       details: {
         left: [
           "• Participate in practice contests",

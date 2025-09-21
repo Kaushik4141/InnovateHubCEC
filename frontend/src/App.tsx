@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import axios from './cookiescheker';
+import axios from 'axios';
 import { useEffect, useState } from 'react';
 import Dashboard from './components/Dashboard';
 import Profile from './components/Profile';
@@ -34,8 +34,8 @@ import CompetitionParticipants from './components/CompetitionParticipants';
 import Projects from './components/Projects'; // Import Projects from its correct location
 import Competitions from './components/Competitions';
 import TeamEvent from './components/TeamEvent';
-import Landing from './components/LandingPage';
 import MainLanding from './components/landingpage/mainlanding';
+
 type Me = {
   _id: string;
   onboardingCompleted?: boolean;
@@ -103,7 +103,7 @@ function AppRoutes() {
     <>
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/home" element={<MainLanding />} />
+       <Route path="/home" element={<MainLanding />} />
         <Route path="/team" element={<Team />} />
         <Route path="/Team" element={<Navigate to="/team" replace />} />
         <Route path="/mentors" element={<Mentors />} />
@@ -137,7 +137,6 @@ function AppRoutes() {
         <Route path="/competitions" element={<RequireAuth><Competitions /></RequireAuth>} />
         <Route path="/competitions/:competitionId/team" element={<RequireAuth><TeamEvent /></RequireAuth>} />
         <Route path="/feedback" element={<FeedbackForm />} />
-        <Route path="/landing" element={<Landing />} />
       </Routes>
 
       {/* Floating Chatbot Button (self-contained) */}

@@ -6,7 +6,7 @@ import {
   Trophy, Handshake, Menu, X, Group, Award, UserCheck, Folder,
   Calendar, Map, Shield, MessageSquare
 } from 'lucide-react';
-import axios from '../cookiescheker';
+import axios from 'axios';
 
 const Header = () => {
   const navigate = useNavigate();
