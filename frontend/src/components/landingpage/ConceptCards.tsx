@@ -19,60 +19,61 @@ const ConceptCards: React.FC = () => {
   const conceptCards: ConceptCard[] = [
     {
       id: 1,
-      title: "Pre-Production",
-      description: "Pre-production serves as the pivotal phase in any creative endeavor, encompassing planning, idea refinement, budgeting, schedule creation, and the meticulous organization of logistical details.",
-      imageUrl: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=220&h=260",
+      title: "Project Showcase",
+      description: "Project Showcase serves as the launchpad for creativity, enabling students to share their innovative work with the community. From detailed descriptions and media uploads to GitHub and live demo links, every project gets the visibility it deserves.",
+      imageUrl: "/public/project showcase.png",
       details: {
         left: [
-          "• Concept Development",
-          "• Location Scouting", 
-          "• Casting and Talent Selection",
-          "• Wardrobe and Styling"
+          "• Upload project title, description, and skills",
+  "• Add images, videos, and media files",
+  "• Link GitHub repositories for visibility",
+  "• Attach live demo URLs for easy access"
         ],
         right: [
-          "• Budgeting and Scheduling",
-          "• Equipment Rental",
-          "• Storyboarding and Shot List"
+          "• Discover projects from peers",
+  "• Get inspired by trending ideas",
+  "• Share updates or improvements",
+  "• Build a public project portfolio"
         ]
       }
     },
     {
       id: 2,
-      title: "Production",
-      description: "Production represents the dynamic phase of a creative project, where the plans from pre-production spring to life, with cameras rolling, actors delivering their performances, and the realization of the creative vision.",
-      imageUrl: "https://images.pexels.com/photos/2240763/pexels-photo-2240763.jpeg?auto=compress&cs=tinysrgb&w=220&h=260",
+      title: "Real-time Chat",
+      description: "Real-time Chat transforms InnovateHubCEC into a collaborative space. Students can join public rooms (General, Projects, etc.) to brainstorm ideas or connect one-on-one with peers and mentors for private discussions. Instant, seamless, and built for teamwork.",
+      imageUrl: "/public/realtimechat.png",
       details: {
         left: [
-          "• Cinematography",
-          "• Drone Videography",
-          "• Live Streaming",
-          "• Steadicam and Gimbal Work"
+          "• Join public chatrooms (General, Projects)",
+  "• Share resources instantly",
+  "• Brainstorm project ideas",
+  "• Engage in campus-wide discussions"
         ],
         right: [
-          "• Multi-Camera Setup",
-          "• Time-Lapse and Slow Motion",
-          "• Green Screen and Chroma Key",
-          "• Dynamic Webinars"
+          "• Start private 1:1 chats with peers/mentors",
+  "• Discuss hackathon collaboration",
+  "• Exchange feedback on projects",
+  "• Powered by Socket.IO for real-time sync"
         ]
       }
     },
     {
       id: 3,
-      title: "Post-Production", 
-      description: "Post-production emerges as the pivotal phase in creative projects, wherein raw content undergoes a transformation into its refined, polished state where editing, sound design, visual effects, and essential adjustments to breathe life into the project.",
-      imageUrl: "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=220&h=260",
+      title: "Coding Contests & Leaderboards", 
+      description: "Coding Contests & Leaderboards drive learning through friendly competition. Students can participate in contests, track GitHub commits, monitor LeetCode progress, and rise on the leaderboard — motivating everyone to push their limits.",
+      imageUrl: "/public/codingcontest.png",
       details: {
         left: [
-          "• Color Grading",
-          "• Audio Enhancement",
-          "• 3D Animation and CGI",
-          "• Subtitles and Closed Captions"
+          "• Participate in practice contests",
+  "• Join running competitions",
+  "• Review ended contest solutions",
+  "• Solve challenges with peers"
         ],
         right: [
-          "• Whiteboard Animation",
-          "• DVD and Blu-ray Authoring",
-          "• Distribution Services",
-          "• Archiving and Backup"
+           "• Track GitHub contributions",
+  "• Monitor LeetCode progress",
+  "• Climb the leaderboard rankings",
+  "• Stay motivated through gamification"
         ]
       }
     }
@@ -109,13 +110,13 @@ const ConceptCards: React.FC = () => {
       <div className="concept w-[var(--box-width)] flex flex-col lg:flex-row items-center lg:items-[unset] gap-[25px] md:gap-0 z-50 pb-[100px]">
         <div className="concept-heading h-full w-[95%] lg:w-[33%] flex flex-col lg:flex-col md:flex-row justify-between items-center md:items-start relative">
           <h2 className="syne text-[25px] lg:text-[30px] font-semibold text-white leading-[1.2em] lg:sticky top-[50px] mb-7 lg:mb-[100px] text-center md:text-start">
-            From Concept To Completion:<br/>
-            We've Got You Covered!
+            From Ideas to Innovation:<br/>
+             Your Journey Starts Here
           </h2>
 
           <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
             <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
-            <span>Explore Services</span>
+            <span>Explore</span>
           </button>
         </div>
 

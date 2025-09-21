@@ -18,8 +18,13 @@ const Navigation: React.FC = () => {
         <div className="header-top flex items-center justify-between">
           <div className="logo">
             <div className="flex items-center gap-2 text-white">
-              <Camera className="w-8 h-8" />
-              <span className="syne text-xl font-bold">Videohut</span>
+              {/* Replace with your actual logo */}
+              <img 
+                src="/public/logo1.png" 
+                alt="Logo" 
+                className="w-8 h-8 object-contain"
+              />
+              <span className="syne text-xl font-bold">InnovateHubCec</span>
             </div>
           </div>
           <div className="links flex items-center gap-[10px]">
