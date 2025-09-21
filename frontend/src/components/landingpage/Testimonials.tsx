@@ -35,8 +35,7 @@ const Testimonials: React.FC = () => {
     <div
       className="testimonial w-full px-[10px] md:px-0 py-[85px] lg:pt-[100px] lg:pb-[175px] flex flex-col items-center gap-[50px] bg-cover bg-center relative"
       style={{
-        backgroundImage:
-          'url(https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=1600)',
+        backgroundImage: 'url(/public/testimonial.png)',
       }}
     >
       <h2 className="syne text-[25px] lg:text-[30px] font-semibold leading-[1.2em] text-white text-center">

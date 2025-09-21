@@ -6,7 +6,7 @@ const About: React.FC = () => {
       <div className="concept w-[var(--box-width)] flex items-center lg:items-[unset] flex-col lg:flex-row z-50 gap-[25px] md:gap-0 lg:pb-[100px]">
         <div className="concept-heading h-full w-[95%] lg:w-[33%] flex flex-col md:flex-row lg:flex-col justify-between items-center md:items-start relative">
           <h2 className="syne text-[30px] font-semibold text-white leading-[1.2em] lg:sticky top-[50px] mb-7 lg:mb-[100px]">
-            About Our Agency
+            About<br/> InnovateHub
           </h2>
 
           <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
@@ -17,13 +17,13 @@ const About: React.FC = () => {
 
         <div className="about-content w-[95%] lg:w-[67%] flex flex-col gap-[15px] lg:gap-[30px]">
           <h2 className="inter text-[30px] md:text-[36px] text-[#ffffff80] font-light leading-[1.2em] tracking-[-1.5px] md:tracking-[-3px]">
-            Established in 2015, we have dedicated ourselves to{' '}
-            <span className="text-white">crafting captivating visual narratives</span>{' '}
-            defined by creativity, innovation, and an unwavering commitment to{' '}
-            <span className="text-white">excellence in video production.</span>
+            InnovateHubCEC is a platform for{' '}
+            <span className="text-white">CEC students to showcase projects, collaborate, and level up their skills.</span>{' '}
+            From project demos to real-time chat and coding leaderboards, we empower students to create, connect, and compete{' '}
+            <span className="text-white">all in one place.</span>
           </h2>
           <p className="inter text-[17px] text-[#fffc] font-light leading-[1.4em]">
-            Our mission is clear: to transform ideas into compelling visual stories. We believe that every project is an opportunity to create something extraordinary. Whether it's a corporate video, a commercial, an event coverage, or an animation, we approach each endeavor with creativity, enthusiasm, and a commitment to exceeding our clients' expectations.
+            Our mission is clear: to transform ideas into impactful projects and meaningful learning experiences. We believe that every student’s idea is an opportunity to create something extraordinary. Whether it’s a project showcase, a real-time collaboration, or a coding challenge, we approach each endeavor with creativity, enthusiasm, and a commitment to helping students excel.
           </p>
 
           <div className="counts w-full flex items-center justify-center lg:justify-[unset] flex-wrap mt-[0px] lg:mt-[40px]">
