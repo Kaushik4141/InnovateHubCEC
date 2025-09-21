@@ -1,6 +1,13 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const About: React.FC = () => {
+  const navigate = useNavigate();
+
+  const goToTeam = () => {
+    navigate('/');
+  };
+
   return (
     <div id="about" className="concept-parent w-full flex justify-center relative mt-[100px] mb-[75px] lg:pb-[100px]">
       <div className="concept w-[var(--box-width)] flex items-center lg:items-[unset] flex-col lg:flex-row z-50 gap-[25px] md:gap-0 lg:pb-[100px]">
@@ -9,9 +16,12 @@ const About: React.FC = () => {
             About<br/> InnovateHub
           </h2>
 
-          <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
+          <button
+            onClick={goToTeam} 
+            className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative"
+          >
             <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
-            <span>Know More About Us</span>
+            <span>Know our team</span>
           </button>
         </div>
 

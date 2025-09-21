@@ -4,27 +4,27 @@ import { gsap } from 'gsap';
 const TextImageMarquee: React.FC = () => {
   const marqueeItems = [
     { 
-      text: "Scriptwriting", 
+      text: "Innovate", 
       image: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     },
     { 
-      text: "Sound Design", 
+      text: "Collaborate", 
       image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     },
     { 
-      text: "Color Grading", 
+      text: "Achieve", 
       image: "https://images.pexels.com/photos/2240763/pexels-photo-2240763.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     },
     { 
-      text: "Motion Graphics", 
+      text: "Explore", 
       image: "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     },
     { 
-      text: "VFX", 
+      text: "Excel", 
       image: "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     },
     { 
-      text: "Filming", 
+      text: "Empower", 
       image: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=175&h=175"
     }
   ];
