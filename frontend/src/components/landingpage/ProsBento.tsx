@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 
 interface BentoCard {
   id: number;
@@ -61,22 +61,8 @@ const ProsBento: React.FC = () => {
     }
   ];
 
-  useEffect(() => {
-    const cards = document.querySelectorAll('.pros-bento-layout .bento-card');
-    
-    cards.forEach((card) => {
-      card.addEventListener('mouseenter', () => {
-        const beforeElement = card as HTMLElement;
-        const afterElement = card as HTMLElement;
-        
-        beforeElement.style.setProperty('--moving-elements-animation', 'movingElements 0.6s ease-in-out forwards');
-        afterElement.style.setProperty('--moving-elements-animation', 'movingElements 0.6s ease-in-out forwards');
-      });
-    });
-  }, []);
-
   return (
-    <div className="pros w-full flex flex-col items-center gap-[50px] md:gap-[85px]">
+    <div className="pros w-full flex flex-col items-center gap-[50px] md:gap-[85px] py-[85px] bg-black">
       <h2 className="syne text-[25px] lg:text-[30px] font-semibold text-white leading-[1em] text-center">
         We're Video Pros in Many Industries!
       </h2>
@@ -87,15 +73,14 @@ const ProsBento: React.FC = () => {
             {bentoCards.slice(0, 4).map((card) => (
               <div 
                 key={card.id}
-                className={`bento-card ${card.className} rounded-[30px] relative overflow-hidden backdrop-blur border border-transparent transition-all duration-500 hover:border-[rgba(255,255,255,0.3)]`}
+                className={`bento-card ${card.className} rounded-[30px] relative overflow-hidden group cursor-pointer`}
               >
-                <img className="w-full h-full object-cover object-center" src={card.imageUrl} alt={card.title} />
-                <div className="overlay w-full h-full absolute top-0 left-0 opacity-0 transition-all duration-400 delay-300 bg-gradient-to-br from-[rgba(7,7,7,1)] to-[rgba(7,7,7,1)]"></div>
-                <div className="text-overlay w-full h-full p-[20px] absolute top-0 left-0 flex flex-col justify-between transition-all duration-500 delay-300">
-                  <h3 className="syne text-[26px] leading-[1em] font-medium text-white transition-all duration-300 delay-300">
+                <img className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110" src={card.imageUrl} alt={card.title} />
+                <div className="absolute inset-0 bg-black bg-opacity-0 transition-all duration-500 group-hover:bg-opacity-70 flex flex-col justify-between p-6">
+                  <h3 className="syne text-[26px] leading-[1em] font-medium text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-150">
                     {card.title}
                   </h3>
-                  <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 transition-all duration-300 delay-300">
+                  <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-300">
                     {card.description}
                   </p>
                 </div>
@@ -104,14 +89,13 @@ const ProsBento: React.FC = () => {
           </div>
 
           <div className="bento-right w-[95%] lg:w-[25%]">
-            <div className={`bento-card ${bentoCards[4].className} rounded-[30px] relative overflow-hidden backdrop-blur border border-transparent transition-all duration-500 hover:border-[rgba(255,255,255,0.3)]`}>
-              <img className="w-full h-full object-cover object-center" src={bentoCards[4].imageUrl} alt={bentoCards[4].title} />
-              <div className="overlay w-full h-full absolute top-0 left-0 opacity-0 transition-all duration-400 delay-300"></div>
-              <div className="text-overlay w-full h-full p-[20px] absolute top-0 left-0 flex flex-col justify-between transition-all duration-500 delay-300">
-                <h3 className="syne text-[26px] leading-[1em] font-medium text-white transition-all duration-300 delay-300">
+            <div className={`bento-card ${bentoCards[4].className} rounded-[30px] relative overflow-hidden group cursor-pointer`}>
+              <img className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110" src={bentoCards[4].imageUrl} alt={bentoCards[4].title} />
+              <div className="absolute inset-0 bg-black bg-opacity-0 transition-all duration-500 group-hover:bg-opacity-70 flex flex-col justify-between p-6">
+                <h3 className="syne text-[26px] leading-[1em] font-medium text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-150">
                   {bentoCards[4].title}
                 </h3>
-                <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 transition-all duration-300 delay-300">
+                <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-300">
                   {bentoCards[4].description}
                 </p>
               </div>
@@ -123,15 +107,14 @@ const ProsBento: React.FC = () => {
           {bentoCards.slice(5, 7).map((card) => (
             <div 
               key={card.id}
-              className={`bento-card ${card.className} rounded-[30px] relative overflow-hidden backdrop-blur border border-transparent transition-all duration-500 hover:border-[rgba(255,255,255,0.3)]`}
+              className={`bento-card ${card.className} rounded-[30px] relative overflow-hidden group cursor-pointer`}
             >
-              <img className="w-full h-full object-cover object-center" src={card.imageUrl} alt={card.title} />
-              <div className="overlay w-full h-full absolute top-0 left-0 opacity-0 transition-all duration-400 delay-300"></div>
-              <div className="text-overlay w-full h-full p-[20px] absolute top-0 left-0 flex flex-col justify-between transition-all duration-500 delay-300">
-                <h3 className="syne text-[26px] leading-[1em] font-medium text-white transition-all duration-300 delay-300">
+              <img className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110" src={card.imageUrl} alt={card.title} />
+              <div className="absolute inset-0 bg-black bg-opacity-0 transition-all duration-500 group-hover:bg-opacity-70 flex flex-col justify-between p-6">
+                <h3 className="syne text-[26px] leading-[1em] font-medium text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-150">
                   {card.title}
                 </h3>
-                <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 transition-all duration-300 delay-300">
+                <p className="inter text-[15px] font-normal leading-[1.5em] text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-300">
                   {card.description}
                 </p>
               </div>
@@ -140,8 +123,8 @@ const ProsBento: React.FC = () => {
         </div>
       </div>
 
-      <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
-        <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
+      <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative bg-red-600 hover:bg-red-700 transition-colors">
+        <div className="red-circle w-[12px] h-[12px] bg-white rounded-full"></div>
         <span>Explore All categories</span>
       </button>
     </div>
