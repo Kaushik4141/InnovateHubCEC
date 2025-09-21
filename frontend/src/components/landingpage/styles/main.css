@@ -54,7 +54,7 @@ header li::before {
     bottom: 0;
     transform: translateX(-50%) scaleX(0);
     transform-origin: center;
-    background: rgb(157, 78, 221); /* Changed from orange to purple */
+    background: rgb(255, 122, 59);
     width: 50%;
     height: 2px;
     transition: all ease 0.4s;
@@ -70,7 +70,7 @@ header li:hover::before {
 
 header li:hover a {
     transform: translateY(-2px);
-    color: rgb(157, 78, 221); /* Changed from orange to purple */
+    color: rgb(255, 122, 59);
 }
 
 header .links button {
@@ -99,7 +99,7 @@ header .links button:hover span {
 }
 
 header .links button:hover {
-    background: rgb(157, 78, 221); /* Changed from orange to purple */
+    background: rgb(255, 122, 59);
     color: #fff;
 }
 
@@ -139,9 +139,9 @@ button.hover-btn::before {
     height: calc(100% - 5px);
     background: radial-gradient(
         127.89999999999999% 258% at -40.300000000000004% 0%,
-        rgb(138, 43, 226) 51.69569534721884%, /* Purple */
-        rgb(186, 85, 211) 75.40622818511069%, /* Violet */
-        rgb(75, 0, 130) 100% /* Dark purple */
+        rgb(255, 122, 59) 51.69569534721884%,
+        rgb(237, 153, 29) 75.40622818511069%,
+        rgb(9, 93, 93) 100%
     );
     border-radius: 50px;
     transform: none;
@@ -293,7 +293,7 @@ button.hover-btn:hover::before {
 }
 
 .pros-bento-layout .bento-card .text-overlay h3 {
-    background-image: linear-gradient(93deg, rgb(138, 43, 226), rgb(186, 85, 211) 42.494226327944574%, rgb(75, 0, 130), rgb(147, 112, 219) 100%);
+    background-image: linear-gradient(93deg, rgb(255, 122, 59), rgb(255, 171, 66) 42.494226327944574%, rgb(9, 93, 93), rgb(255, 99, 111) 100%);
     background-clip: text;
     transition: all ease 0.3s;
     transition-delay: 0.3s;
@@ -451,13 +451,13 @@ button.hover-btn:hover::before {
 }
 
 .footer .footer-inner .footer-top button {
-    background: radial-gradient(50% 50% at 4.7% 0%, rgb(138, 43, 226) 0%, rgb(186, 85, 211) 100%);
+    background: radial-gradient(50% 50% at 4.7% 0%, rgb(255, 122, 59) 0%, rgb(255, 115, 0) 100%);
     transition: all ease 0.5s;
 }
 
 .footer .footer-inner .footer-top button:hover {
     gap: 5px;
-    background: radial-gradient(133% 150% at 3.7% 0%, rgb(138, 43, 226), rgb(186, 85, 211) 0%, rgba(255, 255, 255, 0.03) 38%);
+    background: radial-gradient(133% 150% at 3.7% 0%, rgb(255, 122, 59), rgb(255, 115, 0) 0%, rgba(255, 255, 255, 0.03) 38%);
 }
 
 .footer .footer-inner .footer-top button span.btn-icon {
@@ -528,14 +528,14 @@ button.hover-btn:hover::before {
     bottom: -2px;
     width: 100%;
     height: 2px;
-    background-color: rgb(138, 43, 226); /* Changed from orange to purple */
+    background-color: #ff7a3b;
     transform: scaleX(0);
     transform-origin: center right;
     transition: transform 0.3s ease;
 }
 
 .footer-middle a:hover::after {
-    background-color: rgb(186, 85, 211); /* Changed from orange to violet */
+    background-color: #ed991d;
     transform: scaleX(1);
     transform-origin: center left;
 }
@@ -611,7 +611,7 @@ nav.active header {
     
     .footer .footer-inner .footer-top button:hover {
         gap: 350px;
-        background: radial-gradient(133% 150% at 3.7% 0%, rgb(138, 43, 226), rgb(186, 85, 211) 0%, rgba(255, 255, 255, 0.03) 38%);
+        background: radial-gradient(133% 150% at 3.7% 0%, rgb(255, 122, 59), rgb(255, 115, 0) 0%, rgba(255, 255, 255, 0.03) 38%);
     }
     
     .footer .footer-inner .footer-top button:hover span.btn-icon {
@@ -662,9 +662,9 @@ a#scroll-btn::before {
     height: 100%;
     background: radial-gradient(
         127.89999999999999% 258% at -40.300000000000004% 0%,
-        rgb(138, 43, 226) 51.69569534721884%, /* Purple */
-        rgb(186, 85, 211) 75.40622818511069%, /* Violet */
-        rgb(75, 0, 130) 100% /* Dark purple */
+        rgb(255, 122, 59) 51.69569534721884%,
+        rgb(237, 153, 29) 75.40622818511069%,
+        rgb(9, 93, 93) 100%
     );
     border-radius: 7px;
     transform: none;
