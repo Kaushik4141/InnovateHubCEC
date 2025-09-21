@@ -9,10 +9,11 @@ import BrandPartners from './BrandPartners';
 import Portfolio from './Portfolio';
 import ConceptCards from './ConceptCards';
 import ProsBento from './ProsBento';
-import About from './/About';
-import Testimonials from './Testimonials';
+import About from './About';
+import Contributors from './contributors';
+// import Testimonials from './Testimonials';
 import FAQ from './FAQ';
-import Blogs from './Blogs';
+//import Blogs from './Blogs';
 import TextImageMarquee from './TextImageMarquee';
 import Footer from './Footer';
 import ScrollButton from './ScrollButton';
@@ -20,12 +21,12 @@ import './styles/main.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-function mainlanding() {
+function MainLanding() {
   useEffect(() => {
     // Initialize Lenis smooth scrolling
     const lenis = new Lenis({
       smooth: true,
-      lerp: 0.08
+      lerp: 0.08,
     });
 
     function raf(time: number) {
@@ -62,9 +63,10 @@ function mainlanding() {
       <ConceptCards />
       <ProsBento />
       <About />
-      <Testimonials />
+      <Contributors />
+      {/* <Testimonials /> */}
       <FAQ />
-      <Blogs />
+      {/*<Blogs />*/}
       <TextImageMarquee />
       <Footer />
       <ScrollButton />
@@ -72,4 +74,4 @@ function mainlanding() {
   );
 }
 
-export default mainlanding;
+export default MainLanding;
