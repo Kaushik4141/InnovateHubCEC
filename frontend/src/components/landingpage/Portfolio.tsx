@@ -22,27 +22,27 @@ const Portfolio: React.FC = () => {
     },
     {
       id: 2,
-      title: "Mystic Horizons",
-      company: "ModeElite",
+      title: "Chat",
+      company: "Connect with Peers",
       videoUrl: "/chat.mp4"
     },
     {
       id: 3,
-      title: "Pixel Fusion",
-      company: "Techno",
+      title: "Contest",
+      company: "Compete and Win",
       videoUrl: "/contest.mp4"
     },
     {
       id: 4,
-      title: "EcoExplorer",
-      company: "GreenEarth",
+      title: "Dashboard",
+      company: "Your Central Hub",
       videoUrl: "/dashboard.mp4"
     },
     {
       id: 5,
-      title: "Urban Uplift",
-      company: "MetroScape",
-      videoUrl: "https://framerusercontent.com/assets/t3oWwHTiHPdqvISgXglF9dJecA.mp4"
+      title: "Career Hub",
+      company: "Explore Opportunities",
+      videoUrl: "/job.mp4"
     }
   ];
 
