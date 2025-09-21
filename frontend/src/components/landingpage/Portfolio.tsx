@@ -16,27 +16,27 @@ const Portfolio: React.FC = () => {
   const portfolioItems: PortfolioItem[] = [
     {
       id: 1,
-      title: "GreenWaves",
-      company: "Eco-Warriors",
-      videoUrl: "https://framerusercontent.com/assets/t3oWwHTiHPdqvISgXglF9dJecA.mp4"
+      title: "Leaderboard",
+      company: "Showcase Your Hard Work",
+      videoUrl: "/leaderboard.mp4"
     },
     {
       id: 2,
       title: "Mystic Horizons",
       company: "ModeElite",
-      videoUrl: "https://framerusercontent.com/assets/t3oWwHTiHPdqvISgXglF9dJecA.mp4"
+      videoUrl: "/chat.mp4"
     },
     {
       id: 3,
       title: "Pixel Fusion",
       company: "Techno",
-      videoUrl: "https://framerusercontent.com/assets/t3oWwHTiHPdqvISgXglF9dJecA.mp4"
+      videoUrl: "/contest.mp4"
     },
     {
       id: 4,
       title: "EcoExplorer",
       company: "GreenEarth",
-      videoUrl: "https://framerusercontent.com/assets/t3oWwHTiHPdqvISgXglF9dJecA.mp4"
+      videoUrl: "/dashboard.mp4"
     },
     {
       id: 5,
