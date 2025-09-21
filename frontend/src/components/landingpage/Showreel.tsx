@@ -36,7 +36,7 @@ const Showreel: React.FC = () => {
           muted 
           loop 
           className="w-[95%] h-[60vh] md:h-full rounded-[50px] object-cover object-center"
-          src="/Showreel.mp4"
+          src="./public/showreel.mp4"
         />
       </div>
     </div>
