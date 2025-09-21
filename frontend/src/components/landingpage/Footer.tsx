@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
          }}>
       <div className="footer-inner relative overflow-hidden w-[var(--box-width)] p-[10px] pb-[15px] md:p-[20px] flex flex-col items-center gap-[10px] rounded-[40px]"
            style={{
-             background: 'radial-gradient(133% 150% at var(--footer-bg-value, 3.7% 0%), rgb(255, 122, 59), rgb(255, 115, 0) 0%, rgba(255, 255, 255, 0.03) 38%)'
+             background: 'radial-gradient(133% 150% at var(--footer-bg-value, 3.7% 0%), rgb(192, 132, 252), rgb(147, 51, 234) 0%, rgba(255, 255, 255, 0.03) 38%)'
            }}>
         
         <div className="footer-top w-[95%] lg:w-full flex flex-col items-center gap-[30px]">
@@ -85,9 +85,9 @@ const Footer: React.FC = () => {
                   placeholder="name@email.com" 
                   required
                 />
-                <button className="syne flex items-center justify-center gap-[7px] bg-[#ff7a3b] text-[16px] text-white leading-[1em] font-semibold text-center py-[15px] rounded-[50px] w-[100%] md:w-[30%] lg:w-[28%] cursor-pointer transition-all duration-400">
-                  <div className="red-circle w-[12px] h-[12px] bg-[#ffffff] rounded-full transform scale-0 opacity-0 transition-all duration-400 hover:opacity-100 hover:animate-pulse"></div>  
-                  <span className="transform -translate-x-3 transition-all duration-400 hover:translate-x-0">Subscribe</span>
+                <button className="syne flex items-center justify-center gap-[7px] bg-gradient-to-r from-purple-500 to-purple-700 text-[16px] text-white leading-[1em] font-semibold text-center py-[15px] rounded-[50px] w-[100%] md:w-[30%] lg:w-[28%] cursor-pointer transition-all duration-400 hover:from-purple-600 hover:to-purple-800">
+                  <div className="red-circle w-[12px] h-[12px] bg-[#ffffff] rounded-full transform scale-0 opacity-0 transition-all duration-400 group-hover:opacity-100 group-hover:animate-pulse"></div>  
+                  <span className="transform -translate-x-3 transition-all duration-400 group-hover:translate-x-0">Subscribe</span>
                 </button>
               </form>
             </div>
@@ -97,12 +97,12 @@ const Footer: React.FC = () => {
             <div className="quick-links w-1/2 flex flex-col items-start gap-[15px]">
               <h5 className="syne text-[16px] md:text-[18px] text-white font-semibold leading-[1em]">Quick Links</h5>
               <div className="links w-full flex flex-col items-start gap-[15px]">
-                <a className="inter text-[12px] md:text-[13px] text-[#ff7a3b] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#top">Home</a>
-                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#projects">Projects</a>
-                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#albums">Projects Simplified</a>
-                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#about">About</a>
-                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#blogs">Services</a>
-                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#faq">Contact</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#7F00FF] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#top">Home</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#projects">Projects</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#albums">Projects Simplified</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#about">About</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#blogs">Services</a>
+                <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[ #7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#faq">Contact</a>
               </div>
             </div>
 
@@ -110,17 +110,17 @@ const Footer: React.FC = () => {
               <div className="quick-links w-full flex flex-col items-start gap-[15px]">
                 <h5 className="syne text-[16px] md:text-[18px] text-white font-semibold leading-[1em]">Legal</h5>
                 <div className="links w-full flex flex-col items-start gap-[15px]">
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Privacy Policy</a>
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Terms & Conditions</a>
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Refund Policy</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Privacy Policy</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Terms & Conditions</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Refund Policy</a>
                 </div>
               </div>
               <div className="quick-links w-full flex flex-col items-start gap-[15px]">
                 <h5 className="syne text-[16px] md:text-[18px] text-white font-semibold leading-[1em]">Social Medias</h5>
                 <div className="links w-full flex flex-col items-start gap-[15px]">
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Facebook</a>
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Vimeo</a>
-                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#ed991d] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Tiktok</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Facebook</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Vimeo</a>
+                  <a className="inter text-[12px] md:text-[13px] text-[#fff] hover:text-[#7F00FF] font-semibold hover:underline uppercase transition-colors duration-300" href="#">Tiktok</a>
                 </div>
               </div>
             </div>
