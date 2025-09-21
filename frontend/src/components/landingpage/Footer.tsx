@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { ArrowUp } from 'lucide-react';
 import { gsap } from 'gsap';
-import Logo from '/public/logo1.png'; // Update this path to your logo image
+import Logo from '/logo1.png';
 
 const Footer: React.FC = () => {
   useEffect(() => {

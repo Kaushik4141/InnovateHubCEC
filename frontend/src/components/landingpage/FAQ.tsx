@@ -11,44 +11,43 @@ interface FAQItem {
 const FAQ: React.FC = () => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(null);
 
-  const faqData: FAQItem[] = [
-    {
-      id: 1,
-      question: "What services do you offer?",
-      answer: "We offer a wide range of video production services, including corporate videos, promotional videos, event coverage, animation, and more. Check out our services page for details."
-    },
-    {
-      id: 2,
-      question: "How much does video production cost?",
-      answer: "The cost of video production varies depending on the project's complexity, length, and specific requirements. We provide custom quotes based on your needs, so contact us for a personalized estimate."
-    },
-    {
-      id: 3,
-      question: "How long does it take to produce a video?",
-      answer: "The production timeline depends on the type and scope of the video. Simple projects may take a few weeks, while more complex ones may take several months. We'll provide you with a detailed production schedule during the planning phase."
-    },
-    {
-      id: 4,
-      question: "Can you help with scriptwriting and storyboarding?",
-      answer: "Yes, we offer scriptwriting and storyboarding services to help you develop a compelling narrative and visual concept for your video."
-    },
-    {
-      id: 5,
-      question: "What is the production process like?",
-      answer: "Our production process typically involves pre-production planning, filming or animation, post-production editing, and final delivery. We keep you involved at every stage to ensure your vision is realized."
-    },
-    {
-      id: 6,
-      question: "Do you provide video marketing services?",
-      answer: "Do you provide video marketing services?"
-    },
-    {
-      id: 7,
-      question: "Can you work with a specific budget?",
-      answer: "We can work within a range of budgets and offer options to meet your financial needs while maintaining quality production standards."
-    }
-  ];
-
+ const faqData: FAQItem[] = [
+  {
+    id: 1,
+    question: "What is InnovateHubCEC?",
+    answer: "InnovateHubCEC is an exclusive platform for students of Canara Engineering College (CEC). It's designed to be a central hub where you can showcase your projects, share ideas, compete in coding challenges, and connect with peers and mentors."
+  },
+  {
+    id: 2,
+    question: "Who can join InnovateHubCEC?",
+    answer: "The platform is built exclusively for all current students of Canara Engineering College (CEC), regardless of their branch of engineering. It's a space for our entire campus community to collaborate."
+  },
+  {
+    id: 3,
+    question: "How do the coding leaderboards and contests work?",
+    answer: "The leaderboard automatically tracks and ranks your problem-solving stats from LeetCode and contributions on GitHub. Additionally, you can participate in live DSA contests hosted on the platform to compete directly with your peers."
+  },
+  {
+    id: 4,
+    question: "How can I showcase my projects?",
+    answer: "You can easily add projects to your profile. Just provide details like the project description, technologies used, images or videos, and links to your GitHub repository and a live demo if you have one."
+  },
+  {
+    id: 5,
+    question: "How can I connect with other students on the platform?",
+    answer: "You can follow other students to see their updates and projects on your feed. You can also use the real-time chat feature to join public channels (like 'General' or 'Projects') or start private one-on-one conversations."
+  },
+  {
+    id: 6,
+    question: "Is this platform only for coders?",
+    answer: "Not at all! While we have features like coding leaderboards, InnovateHubCEC is for all engineering students. You can showcase any type of project, from hardware and mechanical designs to software applications."
+  },
+  {
+    id: 7,
+    question: "What information can I add to my profile?",
+    answer: "You can create a comprehensive profile that highlights your skills, certifications, achievements, and projects. You can also link your external profiles like GitHub, LinkedIn, and LeetCode to give a complete view of your capabilities."
+  }
+];
   useEffect(() => {
     const items = document.querySelectorAll('.faq-item');
     
