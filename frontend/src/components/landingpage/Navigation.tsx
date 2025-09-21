@@ -22,19 +22,19 @@ const Navigation: React.FC = () => {
                 alt="InnovateHubCec Logo" 
                 className="w-8 h-8 object-contain"
               />
-              <span className="syne text-xl font-bold">InnovateHubCec</span>
+              <span className="font-syne text-xl font-bold">InnovateHubCec</span>
             </div>
           </div>
           <div className="links flex items-center gap-[10px]">
             <ul className="hidden lg:flex items-center nav-menu">
               <li className="px-[16px] py-[14px] rounded-[50px]">
-                <a className="syne flex text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#top">Our team</a>
+                <a className="font-syne flex text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#top">Our team</a>
               </li>
               <li className="px-[16px] py-[14px] rounded-[50px]">
-                <a className="syne flex text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#projects">Login</a>
+                <a className="font-syne flex text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#projects">Login</a>
               </li>
             </ul>
-            <button className="syne text-[#0d0d0d] bg-white text-[16px] leading-[1em] font-bold px-[33px] py-[17px] items-center gap-[7px] rounded-[50px] cursor-pointer hidden lg:flex">
+            <button className="font-syne text-[#0d0d0d] bg-white text-[16px] leading-[1em] font-bold px-[33px] py-[17px] items-center gap-[7px] rounded-[50px] cursor-pointer hidden lg:flex">
               <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
               <span>Sign Up</span>
             </button>
@@ -52,14 +52,14 @@ const Navigation: React.FC = () => {
         <div className={`mobile-menu flex flex-col items-center w-full gap-4 max-h-0 opacity-0 ${isOpen ? 'active' : ''}`}>
           <ul className="flex flex-col items-center w-full gap-2">
             <li className="px-[16px] py-[14px] rounded-[50px] w-full text-center">
-              <a className="syne flex justify-center text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#top" onClick={closeMenu}>Our Team</a>
+              <a className="font-syne flex justify-center text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#top" onClick={closeMenu}>Our Team</a>
             </li>
             <li className="px-[16px] py-[14px] rounded-[50px] w-full text-center">
-              <a className="syne flex justify-center text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#projects" onClick={closeMenu}>Login</a>
+              <a className="font-syne flex justify-center text-[16px] font-semibold leading-[1em] text-[#ffffffcc]" href="#projects" onClick={closeMenu}>Login</a>
             </li>
             
           </ul>
-          <button className="syne text-[#0d0d0d] bg-Purple text-[16px] leading-[1em] font-bold px-[33px] py-[17px] rounded-[50px] cursor-pointer">
+          <button className="font-syne text-[#0d0d0d] bg-Purple text-[16px] leading-[1em] font-bold px-[33px] py-[17px] rounded-[50px] cursor-pointer">
             Sign Up
           </button>
         </div>
