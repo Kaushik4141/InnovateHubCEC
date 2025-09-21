@@ -62,7 +62,7 @@ const ProsBento: React.FC = () => {
   ];
 
   return (
-    <div className="pros w-full flex flex-col items-center gap-[50px] md:gap-[85px] py-[85px] bg-black">
+    <div className="pros w-full flex flex-col items-center gap-[50px] md:gap-[85px] py-[85px]">
       <h2 className="syne text-[25px] lg:text-[30px] font-semibold text-white leading-[1em] text-center">
         We're Video Pros in Many Industries!
       </h2>

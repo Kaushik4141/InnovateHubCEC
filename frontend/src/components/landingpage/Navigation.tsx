@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Camera } from 'lucide-react';
 
 const Navigation: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,10 +17,9 @@ const Navigation: React.FC = () => {
         <div className="header-top flex items-center justify-between">
           <div className="logo">
             <div className="flex items-center gap-2 text-white">
-              {/* Replace with your actual logo */}
               <img 
-                src="/public/logo1.png" 
-                alt="Logo" 
+                src="/logo1.png" 
+                alt="InnovateHubCec Logo" 
                 className="w-8 h-8 object-contain"
               />
               <span className="syne text-xl font-bold">InnovateHubCec</span>
