@@ -79,42 +79,50 @@ function MainLanding() {
     };
   }, []);
 
-  // Loading animation
-  if (isLoggedIn === null || !minLoadingElapsed) {
-    return (
-      <div className="min-h-screen bg-gray-900 flex items-center justify-center p-6">
-        <img
-          src="loa.gif"
-          alt="Loading..."
-          className="w-full max-w-[650px] h-auto rounded-xl object-cover shadow-lg"
-        />
-      </div>
-    );
-  }
-
   // When logged in, navigate() will redirect; render nothing
   if (isLoggedIn) {
     return null;
   }
 
   return (
-    <div className="mainlanding">
-      <Navigation />
-      <Hero />
-      <Showreel />
-      <BrandPartners />
-      <Portfolio />
-      <ConceptCards />
-      <ProsBento />
-      <About />
-      <Contributors />
-      {/* <Testimonials /> */}
-      <FAQ />
-      {/*<Blogs />*/}
-      <TextImageMarquee />
-      <Footer />
-      <ScrollButton />
-    </div>
+    <>
+      {/* Loading overlay */}
+      {(isLoggedIn === null || !minLoadingElapsed) && (
+        <div className="fixed inset-0 z-50 bg-gray-900 flex items-center justify-center p-6">
+          <img
+            src="loa.gif"
+            alt="Loading..."
+            className="w-full max-w-[650px] h-auto rounded-xl object-cover shadow-lg"
+          />
+        </div>
+      )}
+
+      {/* Main content - always rendered but initially hidden */}
+      <div 
+        className="mainlanding"
+        style={{
+          visibility: isLoggedIn === null || !minLoadingElapsed ? 'hidden' : 'visible',
+          opacity: isLoggedIn === null || !minLoadingElapsed ? 0 : 1,
+          transition: 'opacity 0.5s ease-in-out'
+        }}
+      >
+        <Navigation />
+        <Hero />
+        <Showreel />
+        <BrandPartners />
+        <Portfolio />
+        <ConceptCards />
+        <ProsBento />
+        <About />
+        <Contributors />
+        {/* <Testimonials /> */}
+        <FAQ />
+        {/*<Blogs />*/}
+        <TextImageMarquee />
+        <Footer />
+        <ScrollButton />
+      </div>
+    </>
   );
 }
 
