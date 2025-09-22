@@ -111,7 +111,7 @@ const Portfolio: React.FC = () => {
           What We Bring to the Table 
           </h2>
           <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative">
-            <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
+            <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full" onClick={() => window.location.href = '/register'}></div>
             <span>See All Features</span>
           </button>
         </div>

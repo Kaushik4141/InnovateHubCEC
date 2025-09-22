@@ -57,6 +57,7 @@ const Footer: React.FC = () => {
   style={{
     background: 'linear-gradient(90deg, rgb(138, 43, 226) 51.7%, rgb(186, 85, 211) 75.4%, rgb(75, 0, 130) 100%)'
   }}
+  onClick={() => window.location.href = '/register'}
 >
   <span className="btn-text pl-[10px] py-[25px] md:py-[30px] md:pl-[30px] text-white">
     Let's Collaborate

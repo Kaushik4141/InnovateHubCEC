@@ -125,7 +125,7 @@ const ProsBento: React.FC = () => {
         </div>
       </div>
 
-      <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative bg-red-600 hover:bg-red-700 transition-colors">
+      <button className="syne hover-btn text-[14px] lg:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[18px] px-[30px] lg:py-[17px] lg:px-[33px] cursor-pointer flex items-center gap-[8px] relative bg-red-600 hover:bg-red-700 transition-colors" onClick={() => window.location.href = '/register'}>
         <div className="red-circle w-[12px] h-[12px] bg-white rounded-full"></div>
         <span>Join With Us</span>
       </button>

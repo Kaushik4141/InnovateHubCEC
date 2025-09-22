@@ -102,8 +102,8 @@ function AppRoutes() {
   return (
     <>
       <Routes>
-        <Route path="/" element={<LandingPage />} />
-       <Route path="/home" element={<MainLanding />} />
+        <Route path="/home" element={<LandingPage />} />
+       <Route path="/" element={<MainLanding />} />
         <Route path="/team" element={<Team />} />
         <Route path="/Team" element={<Navigate to="/team" replace />} />
         <Route path="/mentors" element={<Mentors />} />

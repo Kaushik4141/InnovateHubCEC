@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
           InnovateHubCEC is your gateway to showcasing projects, connecting with mentors, 
           and participating in exciting competitions. Join us and bring your ideas to life.
         </p>
-        <button className="syne hover-btn text-[14px] md:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[17px] px-[33px] cursor-pointer flex items-center gap-[8px] relative">
+        <button className="syne hover-btn text-[14px] md:text-[16px] font-bold leading-[1em] text-white rounded-[50px] py-[17px] px-[33px] cursor-pointer flex items-center gap-[8px] relative" onClick={() => window.location.href = '/register'}>
           <div className="red-circle w-[12px] h-[12px] bg-[#FF000D] rounded-full"></div>
           <span>Get Started</span>
         </button>
