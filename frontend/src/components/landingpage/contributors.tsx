@@ -149,9 +149,8 @@ const ContributorsSection: React.FC = () => {
               );
 
               return (
-                <div className="min-h-screen flex items-center justify-center py-16">
+                <div key={contributor.github} className="min-h-screen flex items-center justify-center py-16">
                   <motion.div
-                    key={contributor.name}
                     className="syne bg-gradient-to-br from-gray-900 to-[#0F172A] rounded-xl shadow-2xl p-12 flex flex-col items-center md:flex-row gap-12 max-w-4xl mx-auto border border-gray-800/50"
                     style={{ opacity, y, scale }}
                     transition={{ type: "spring", stiffness: 100, damping: 15 }}

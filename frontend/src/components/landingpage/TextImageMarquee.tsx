@@ -25,7 +25,7 @@ const TextImageMarquee: React.FC = () => {
     },
     { 
       text: "Empower", 
-      image: "/empower.png"
+      image: "/Empower.png"
     }
   ];
 

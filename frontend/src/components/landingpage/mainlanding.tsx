@@ -1,7 +1,8 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { useNavigate } from 'react-router-dom';
 import Navigation from './Navigation';
 import Hero from './Hero';
 import Showreel from './Showreel';
@@ -22,10 +23,35 @@ import './styles/main.css';
 gsap.registerPlugin(ScrollTrigger);
 
 function MainLanding() {
+  const navigate = useNavigate();
+  const [isLoggedIn, setIsLoggedIn] = useState<boolean | null>(null);
+  const [minLoadingElapsed, setMinLoadingElapsed] = useState(false);
+  const apiBase = import.meta.env.VITE_API_URL || window.location.origin;
+
+  // All useEffect hooks at the top level
   useEffect(() => {
-    // Initialize Lenis smooth scrolling
+    // Check logged-in status
+    fetch(`${apiBase}/api/v1/users/current-user`, { credentials: 'include' })
+      .then(res => res.ok ? res.json() : Promise.reject())
+      .then(data => setIsLoggedIn(!!data?.data))
+      .catch(() => setIsLoggedIn(false));
+
+    // Minimum loading time (4.4s)
+    const timer = setTimeout(() => setMinLoadingElapsed(true), 4400);
+    return () => clearTimeout(timer);
+  }, []);
+
+  // Redirect effect
+  useEffect(() => {
+    if (isLoggedIn && minLoadingElapsed) {
+      navigate('/dashboard');
+    }
+  }, [isLoggedIn, minLoadingElapsed, navigate]);
+
+  // Smooth scrolling effect
+  useEffect(() => {
     const lenis = new Lenis({
-      smooth: true,
+      smoothWheel: true,
       lerp: 0.08,
     });
 
@@ -37,21 +63,39 @@ function MainLanding() {
     requestAnimationFrame(raf);
 
     // Handle anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
+    document.querySelectorAll('a[href^="#"]').forEach((anchor: Element) => {
+      anchor.addEventListener('click', (e: Event) => {
         e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href') || '');
+        const href = (anchor as HTMLAnchorElement).getAttribute('href') || '';
+        const target = document.querySelector(href) as HTMLElement;
         if (target) {
           lenis.scrollTo(target);
         }
       });
     });
 
-    // Cleanup
     return () => {
       lenis.destroy();
     };
   }, []);
+
+  // Loading animation
+  if (isLoggedIn === null || !minLoadingElapsed) {
+    return (
+      <div className="min-h-screen bg-gray-900 flex items-center justify-center p-6">
+        <img
+          src="loa.gif"
+          alt="Loading..."
+          className="w-full max-w-[650px] h-auto rounded-xl object-cover shadow-lg"
+        />
+      </div>
+    );
+  }
+
+  // When logged in, navigate() will redirect; render nothing
+  if (isLoggedIn) {
+    return null;
+  }
 
   return (
     <div className="mainlanding">
