@@ -26,12 +26,18 @@ function MainLanding() {
   const navigate = useNavigate();
   const [isLoggedIn, setIsLoggedIn] = useState<boolean | null>(null);
   const [minLoadingElapsed, setMinLoadingElapsed] = useState(false);
-  const apiBase = import.meta.env.VITE_API_URL || window.location.origin;
+  const apiBase = 'https://innovatehubcec.onrender.com';
 
   // All useEffect hooks at the top level
   useEffect(() => {
     // Check logged-in status
-    fetch(`${apiBase}/api/v1/users/current-user`, { credentials: 'include' })
+    fetch(`${apiBase}/api/v1/users/current-user`, { 
+      credentials: 'include',
+      headers: {
+        'Accept': 'application/json',
+        'Content-Type': 'application/json'
+      }
+    })
       .then(res => res.ok ? res.json() : Promise.reject())
       .then(data => setIsLoggedIn(!!data?.data))
       .catch(() => setIsLoggedIn(false));
