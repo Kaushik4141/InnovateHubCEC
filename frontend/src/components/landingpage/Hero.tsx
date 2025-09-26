@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
         playsInline
         className="absolute inset-0 w-full h-full object-cover"
       >
-        <source src="/dronecec.mp4" type="video/mp4" />
+        <source src="https://res.cloudinary.com/dtejzccrf/video/upload/v1758896222/dronecec_bmtt0p.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
 
